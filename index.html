@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Ian AI Assistant is an AI-powered conversational assistant available through WhatsApp.">
+  <meta name="theme-color" content="#10172a">
+  <title>Ian AI Assistant — Your AI assistant on WhatsApp</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="/" aria-label="Ian AI Assistant home">
+      <span class="brand-mark">IA</span><span>Ian AI Assistant</span>
+    </a>
+    <nav aria-label="Main navigation">
+      <a href="#features">Features</a>
+      <a href="#how-it-works">How it works</a>
+      <a href="/privacy.html">Privacy</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> AI assistance through WhatsApp</p>
+        <h1>Ideas, answers and help — <em>in one conversation.</em></h1>
+        <p class="lead">Ian AI Assistant is an experimental conversational assistant designed to make AI-powered help accessible through WhatsApp.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#how-it-works">Explore the service <span aria-hidden="true">↗</span></a>
+          <a class="text-link" href="/privacy.html">Read the privacy notice</a>
+        </div>
+        <p class="fine-print">Independent service. Not affiliated with or endorsed by WhatsApp, Meta, OpenAI, Google, Groq or Cloudflare.</p>
+      </div>
+      <div class="hero-art" aria-label="Abstract illustration representing connected AI services" role="img">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="core"><span>IAN</span><strong>AI</strong><small>ASSISTANT</small></div>
+        <span class="node node-a">GPT</span><span class="node node-b">LLM</span><span class="node node-c">CHAT</span>
+      </div>
+    </section>
+
+    <section class="section" id="features">
+      <div class="section-heading">
+        <p class="eyebrow">CAPABILITIES</p>
+        <h2>One assistant, multiple AI engines.</h2>
+        <p>Choose a supported model with a command, or use the default routing flow when no model command is provided.</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature-card"><span class="card-icon">✦</span><h3>Conversational help</h3><p>Ask questions and get responses in a familiar WhatsApp chat.</p></article>
+        <article class="feature-card"><span class="card-icon">⌘</span><h3>Model selection</h3><p>Use supported chat commands to select an available AI model.</p></article>
+        <article class="feature-card"><span class="card-icon">↻</span><h3>Fallback routing</h3><p>The default flow can try configured AI services when a preferred route is unavailable.</p></article>
+      </div>
+    </section>
+
+    <section class="section workflow" id="how-it-works">
+      <div class="section-heading">
+        <p class="eyebrow">HOW IT WORKS</p>
+        <h2>From WhatsApp message to AI response.</h2>
+      </div>
+      <ol class="steps">
+        <li><span>01</span><div><h3>Send a WhatsApp message</h3><p>Your message is received through the WhatsApp Business Platform.</p></div></li>
+        <li><span>02</span><div><h3>Secure routing</h3><p>A Cloudflare Worker processes the webhook and selects a configured AI route.</p></div></li>
+        <li><span>03</span><div><h3>Receive a response</h3><p>The generated response is returned to the WhatsApp conversation, subject to provider and platform availability.</p></div></li>
+      </ol>
+      <div class="command-panel">
+        <p class="eyebrow">SUPPORTED COMMANDS</p>
+        <div><code>/gpt</code><span>Use the configured GPT route</span></div>
+        <div><code>/groq</code><span>Use the configured Groq route</span></div>
+        <div><code>/llama</code><span>Use the configured Llama route</span></div>
+        <div><code>/gemini</code><span>Use the configured Gemini route</span></div>
+        <div><code>Message</code><span>Use the default fallback routing</span></div>
+      </div>
+    </section>
+
+    <section class="notice">
+      <div><p class="eyebrow">PLEASE NOTE</p><h2>Use thoughtfully.</h2></div>
+      <p>AI responses can be incomplete or inaccurate. Check important information independently. Do not send passwords, payment details, government identifiers, confidential business information or other sensitive data to the assistant.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand" href="/"><span class="brand-mark">IA</span><span>Ian AI Assistant</span></a>
+    <div class="footer-links"><a href="/privacy.html">Privacy notice</a><a href="#top">Back to top ↑</a></div>
+    <p>© <span id="year"></span> Ian AI Assistant. All rights reserved.</p>
+  </footer>
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+</html>
